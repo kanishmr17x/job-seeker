@@ -1,0 +1,25 @@
+{
+  "name": "job-seeker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "JOB SEEKER — Professional Internship and Job Portal monorepo",
+  "workspaces": [
+    "apps/frontend",
+    "apps/backend"
+  ],
+  "scripts": {
+    "dev": "concurrently --names \"FRONTEND,BACKEND\" --prefix-colors \"cyan,green\" \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "npm --workspace=apps/frontend run dev",
+    "dev:backend": "npm --workspace=apps/backend run dev",
+    "build": "npm --workspace=apps/backend run build && npm --workspace=apps/frontend run build",
+    "typecheck": "npm --workspace=apps/backend run typecheck && npm --workspace=apps/frontend run typecheck",
+    "lint": "npm --workspace=apps/frontend run lint"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}
