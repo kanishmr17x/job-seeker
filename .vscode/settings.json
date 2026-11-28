@@ -1,0 +1,33 @@
+{
+  "files.exclude": {
+    "**/dist": true,
+    "**/dist/**": true,
+    "**/dist-ssr": true,
+    "**/node_modules": true,
+    "**/node_modules/**": true,
+    "**/.venv": true,
+    "**/.venv/**": true,
+    "**/__pycache__": true,
+    "**/*.pyc": true,
+    "**/.pytest_cache": true,
+    "**/.vite": true,
+    "**/.eslintcache": true,
+    "**/*.tsbuildinfo": true,
+    "**/coverage": true
+  },
+  "search.exclude": {
+    "**/dist": true,
+    "**/dist/**": true,
+    "**/dist-ssr": true,
+    "**/node_modules": true,
+    "**/node_modules/**": true,
+    "**/.venv": true,
+    "**/.venv/**": true,
+    "**/__pycache__": true,
+    "**/.pytest_cache": true,
+    "**/.vite": true,
+    "**/.eslintcache": true,
+    "**/*.tsbuildinfo": true,
+    "**/coverage": true
+  }
+}

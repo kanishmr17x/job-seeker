@@ -6,5 +6,11 @@ export function notFoundHandler(
   _res: Response,
   next: NextFunction,
 ): void {
-  next(new AppError(`Route not found: ${req.method} ${req.originalUrl}`, 404));
+  next(
+    new AppError(
+      `Route not found: ${req.method} ${req.originalUrl}`,
+      404,
+      'ROUTE_NOT_FOUND',
+    ),
+  );
 }

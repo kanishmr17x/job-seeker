@@ -1,10 +1,20 @@
 export class AppError extends Error {
   public readonly statusCode: number;
+  public readonly code: string;
+  public readonly errors?: Record<string, string[] | undefined>;
   public readonly isOperational: boolean;
 
-  constructor(message: string, statusCode = 500, isOperational = true) {
+  constructor(
+    message: string,
+    statusCode = 500,
+    code = 'INTERNAL_SERVER_ERROR',
+    errors?: Record<string, string[] | undefined>,
+    isOperational = true,
+  ) {
     super(message);
     this.statusCode = statusCode;
+    this.code = code;
+    this.errors = errors;
     this.isOperational = isOperational;
     Object.setPrototypeOf(this, AppError.prototype);
   }
